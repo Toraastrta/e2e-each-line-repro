@@ -1,0 +1,11 @@
+{
+  "name": "e2e-each-line-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "e2e run"
+  },
+  "devDependencies": {
+    "e2e": "0.26.0"
+  }
+}
